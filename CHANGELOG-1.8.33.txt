@@ -1,0 +1,7 @@
+1.8.33-alpha1 – Android Manager Foundation
+- Android Studio project (Java + WebView).
+- Offline bundled application UI.
+- Mobile responsive layout and touch sizing.
+- Local browser storage enabled.
+- No APK artifact included; Android SDK/Gradle unavailable in build environment.
+- No completed device-to-PC synchronization in this alpha.
